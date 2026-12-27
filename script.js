@@ -49,10 +49,10 @@
 
   /* ---------- plan data (fictional) ---------- */
   var PLANS = {
-    pro: {
-      name: 'Pro',
-      price: '$49 / month',
-      due: '$49.00 due today',
+    economy: {
+      name: 'Economy',
+      price: 'Setup $7.99 + $4.99 / month',
+      due: '$7.99 due today (setup fee)',
       perks: [
         'Complete site analysis',
         'Advanced site analytics',
@@ -61,12 +61,12 @@
         'Monthly reports'
       ]
     },
-    business: {
-      name: 'Business',
-      price: '$200 activation + $1 / month',
-      due: '$200.00 due today',
+    professional: {
+      name: 'Professional',
+      price: 'Setup $11.99 + $2.99 / month',
+      due: '$11.99 due today (setup fee)',
       perks: [
-        'Everything in the Pro plan',
+        'Everything in the Economy plan',
         'Unlimited keyword research',
         'Weekly automated audits',
         'AI content writer — 50 articles / month',
@@ -74,13 +74,13 @@
         'Priority support'
       ]
     },
-    enterprise: {
-      name: 'Enterprise',
-      price: 'Custom pricing',
-      due: 'Custom quote, calculated at activation',
+    business: {
+      name: 'Business',
+      price: 'Setup $299.99 + $49.99 / month',
+      due: '$299.99 due today (setup fee)',
       perks: [
-        'Unlimited site analysis',
-        'All advanced features',
+        'Everything in the Professional plan',
+        'Multi-site management',
         'Dedicated success manager',
         'Custom branded reports',
         'SLA and special support'
@@ -136,7 +136,7 @@
 
   /* ---------- open / close wizard ---------- */
   function openWizard(planKey) {
-    currentPlan = PLANS[planKey] || PLANS.pro;
+    currentPlan = PLANS[planKey] || PLANS.economy;
     lastFocus = document.activeElement;
 
     document.getElementById('planName').textContent = currentPlan.name;

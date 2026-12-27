@@ -219,6 +219,7 @@ section[id]{scroll-margin-top:86px}
 .plan h3{font-size:1.1rem}
 .plan-tag{font-size:.8rem;margin-top:2px}
 .price{margin:16px 0 4px;display:flex;align-items:baseline;gap:6px}
+.price+.price{margin-top:2px}
 .price .amount{font-size:2.2rem;font-weight:800;color:#fff}
 .price .per{color:var(--mut);font-size:.85rem}
 .price-sub{font-size:.8rem;color:#9db4ff;margin-bottom:14px}

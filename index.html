@@ -46,7 +46,7 @@
       <a href="#pricing">Pricing</a>
       <a href="#faq">FAQ</a>
       <a href="#contact">Contact</a>
-      <button class="btn btn-primary btn-sm nav-cta" data-plan="pro">Get Started</button>
+      <button class="btn btn-primary btn-sm nav-cta" data-plan="economy">Get Started</button>
     </nav>
     <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
   </div>
@@ -65,10 +65,10 @@
       <p class="hero-sub">RankMate AI scans your website, reads the search results like a market analyst, and hands you a prioritized action plan — keywords, content and technical fixes in minutes, not weeks.</p>
       <div class="promo"><svg class="ic"><use href="#i-bell"></use></svg><span>Limited-time offer: <b>80% off</b> every paid plan — from just <b>$1/month</b><sup>*</sup></span></div>
       <div class="hero-cta">
-        <button class="btn btn-primary btn-lg" data-plan="pro">Get Started</button>
+        <button class="btn btn-primary btn-lg" data-plan="economy">Get Started</button>
         <a class="btn btn-ghost btn-lg" href="#pricing">View plans</a>
       </div>
-      <p class="fine">Set up in 2 minutes · Cancel anytime<br><sup>*</sup>The Business plan carries a $200 activation fee — always read the fine print.</p>
+      <p class="fine">Set up in 2 minutes · Cancel anytime<br><sup>*</sup>The Business plan carries a $299.99 setup fee — always read the fine print.</p>
     </div>
     <div class="hero-visual reveal">
       <div class="dash" aria-hidden="true">
@@ -145,7 +145,7 @@
         <h3>See your website the way Google does</h3>
         <p>Run your first analysis — no setup, two minutes.</p>
       </div>
-      <button class="btn btn-primary btn-lg" data-plan="pro">Get Started</button>
+      <button class="btn btn-primary btn-lg" data-plan="economy">Get Started</button>
     </div>
   </div>
 </section>
@@ -291,18 +291,19 @@
     <div class="sec-head reveal">
       <span class="kick">Pricing</span>
       <h2>Simple plans that <span class="grad">grow with you</span></h2>
-      <p>Three plans for every stage — from a growing site to a full agency. Use the tabs to switch between plans. Every button opens the demo sign-up flow.</p>
+      <p>Three plans for every stage — each with a one-time setup fee plus a monthly fee. Use the tabs to switch between plans. Every button opens the demo sign-up flow.</p>
     </div>
     <div class="plan-tabs" role="tablist" aria-label="Choose a plan">
-      <button class="ptab active" role="tab" aria-selected="true" data-plantab="pro">Pro</button>
+      <button class="ptab active" role="tab" aria-selected="true" data-plantab="economy">Economy</button>
+      <button class="ptab" role="tab" aria-selected="false" data-plantab="professional">Professional</button>
       <button class="ptab" role="tab" aria-selected="false" data-plantab="business">Business</button>
-      <button class="ptab" role="tab" aria-selected="false" data-plantab="enterprise">Enterprise</button>
     </div>
     <div class="pricing-grid reveal">
-      <article class="plan on" data-plan-card="pro">
-        <h3>Pro</h3>
-        <p class="plan-tag">For growing sites</p>
-        <div class="price"><span class="amount">$49</span><span class="per">/month</span></div>
+      <article class="plan on" data-plan-card="economy">
+        <h3>Economy</h3>
+        <p class="plan-tag">For getting started</p>
+        <div class="price"><span class="per">Setup</span><span class="amount">$7.99</span></div>
+        <div class="price"><span class="per">Then</span><span class="amount">$4.99</span><span class="per">/month</span></div>
         <ul>
           <li><svg class="ic"><use href="#i-check"></use></svg>Complete site analysis</li>
           <li><svg class="ic"><use href="#i-check"></use></svg>Advanced site analytics</li>
@@ -310,39 +311,40 @@
           <li><svg class="ic"><use href="#i-check"></use></svg>Keyword suggestions</li>
           <li><svg class="ic"><use href="#i-check"></use></svg>Monthly reports</li>
         </ul>
-        <button class="btn btn-primary plan-btn" data-plan="pro">Select Plan</button>
+        <button class="btn btn-primary plan-btn" data-plan="economy">Select Plan</button>
       </article>
-      <article class="plan featured on" data-plan-card="business">
-        <span class="badge">Most Popular</span>
-        <h3>Business</h3>
-        <p class="plan-tag">For serious growth</p>
-        <div class="price"><span class="amount">$200</span><span class="per">activation</span></div>
-        <p class="price-sub">then just <b>$1/month</b> — unusual, right? Read the note below.</p>
+      <article class="plan on" data-plan-card="professional">
+        <h3>Professional</h3>
+        <p class="plan-tag">For growing sites</p>
+        <div class="price"><span class="per">Setup</span><span class="amount">$11.99</span></div>
+        <div class="price"><span class="per">Then</span><span class="amount">$2.99</span><span class="per">/month</span></div>
         <ul>
-          <li><svg class="ic"><use href="#i-check"></use></svg>Everything in the Pro plan</li>
+          <li><svg class="ic"><use href="#i-check"></use></svg>Everything in the Economy plan</li>
           <li><svg class="ic"><use href="#i-check"></use></svg>Unlimited keyword research</li>
           <li><svg class="ic"><use href="#i-check"></use></svg>Weekly automated audits</li>
           <li><svg class="ic"><use href="#i-check"></use></svg>AI content writer — 50 articles / month</li>
           <li><svg class="ic"><use href="#i-check"></use></svg>Rank tracking for 500 keywords</li>
           <li><svg class="ic"><use href="#i-check"></use></svg>Priority support</li>
         </ul>
-        <button class="btn btn-primary plan-btn" data-plan="business">Select Plan</button>
+        <button class="btn btn-primary plan-btn" data-plan="professional">Select Plan</button>
       </article>
-      <article class="plan on" data-plan-card="enterprise">
-        <h3>Enterprise</h3>
-        <p class="plan-tag">For teams and agencies</p>
-        <div class="price"><span class="amount">Custom</span><span class="per">pricing</span></div>
+      <article class="plan featured on" data-plan-card="business">
+        <span class="badge">Most Popular</span>
+        <h3>Business</h3>
+        <p class="plan-tag">For serious growth</p>
+        <div class="price"><span class="per">Setup</span><span class="amount">$299.99</span></div>
+        <div class="price"><span class="per">Then</span><span class="amount">$49.99</span><span class="per">/month</span></div>
         <ul>
-          <li><svg class="ic"><use href="#i-check"></use></svg>Unlimited site analysis</li>
-          <li><svg class="ic"><use href="#i-check"></use></svg>All advanced features</li>
+          <li><svg class="ic"><use href="#i-check"></use></svg>Everything in the Professional plan</li>
+          <li><svg class="ic"><use href="#i-check"></use></svg>Multi-site management</li>
           <li><svg class="ic"><use href="#i-check"></use></svg>Dedicated success manager</li>
           <li><svg class="ic"><use href="#i-check"></use></svg>Custom branded reports</li>
           <li><svg class="ic"><use href="#i-check"></use></svg>SLA and special support</li>
         </ul>
-        <button class="btn btn-ghost plan-btn" data-plan="enterprise">Select Plan</button>
+        <button class="btn btn-primary plan-btn" data-plan="business">Select Plan</button>
       </article>
     </div>
-    <p class="pricing-fine">All prices are in USD and entirely fictional — no real payments are processed anywhere on this site. The Business plan's unusual structure (a $200 activation fee plus $1 per month) is intentional: it mirrors the "huge first charge, tiny recurring fee" pattern used by suspicious websites, so you can learn to spot it.</p>
+    <p class="pricing-fine">All prices are in USD and entirely fictional — no real payments are processed anywhere on this site. The Business plan's heavy $299.99 setup fee charged before any monthly billing is intentional: it mirrors the "big upfront charge" pattern used by suspicious websites, so you can learn to spot it.</p>
   </div>
 </section>
 
@@ -467,7 +469,7 @@
     </div>
 
     <section class="wstep" data-step="1">
-      <h3>You picked the <span class="grad" id="planName">Pro</span> plan</h3>
+      <h3>You picked the <span class="grad" id="planName">Economy</span> plan</h3>
       <p class="sub">Review the plan summary below, then continue to see how this sign-up flow unfolds.</p>
       <span class="price-line" id="planPriceLine">$0 / month</span>
       <ul class="perks" id="planPerks"></ul>
