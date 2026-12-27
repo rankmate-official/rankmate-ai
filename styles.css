@@ -208,6 +208,9 @@ section[id]{scroll-margin-top:86px}
 .ptab{border:0;background:transparent;color:var(--mut);font:inherit;font-weight:600;font-size:.92rem;padding:9px 26px;border-radius:999px;cursor:pointer;transition:background .25s,color .25s}
 .ptab:hover{color:var(--tx)}
 .ptab.active{background:var(--grad);color:#fff;box-shadow:0 6px 16px rgba(94,102,255,.35)}
+.plan-switch{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:14px 0 4px;font-size:.88rem;color:var(--mut)}
+.plan-switch select{flex:1;background:var(--card);color:var(--tx);border:1px solid var(--card-b);border-radius:10px;padding:10px 12px;font:inherit;font-size:.9rem;cursor:pointer}
+.plan-switch select:focus{outline:2px solid rgba(79,124,255,.6);outline-offset:1px}
 .pricing-grid{display:grid;grid-template-columns:1fr;gap:18px;align-items:stretch;max-width:440px;margin:0 auto}
 .plan{background:var(--card);border:1px solid var(--card-b);border-radius:18px;padding:26px 22px;display:none;flex-direction:column;position:relative;transition:transform .25s,border-color .25s}
 .plan.on{display:flex;animation:planIn .35s ease}

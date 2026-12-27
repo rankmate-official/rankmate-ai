@@ -50,6 +50,7 @@
   /* ---------- plan data (fictional) ---------- */
   var PLANS = {
     economy: {
+      key: 'economy',
       name: 'Economy',
       price: 'Setup $7.99 + $4.99 / month',
       due: '$7.99 due today (setup fee)',
@@ -62,6 +63,7 @@
       ]
     },
     professional: {
+      key: 'professional',
       name: 'Professional',
       price: 'Setup $11.99 + $2.99 / month',
       due: '$11.99 due today (setup fee)',
@@ -75,6 +77,7 @@
       ]
     },
     business: {
+      key: 'business',
       name: 'Business',
       price: 'Setup $299.99 + $49.99 / month',
       due: '$299.99 due today (setup fee)',
@@ -135,10 +138,7 @@
   }
 
   /* ---------- open / close wizard ---------- */
-  function openWizard(planKey) {
-    currentPlan = PLANS[planKey] || PLANS.economy;
-    lastFocus = document.activeElement;
-
+  function renderPlan() {
     document.getElementById('planName').textContent = currentPlan.name;
     document.getElementById('planPriceLine').textContent = currentPlan.price;
     document.getElementById('dueLine').textContent = currentPlan.due;
@@ -156,6 +156,16 @@
       li.appendChild(document.createTextNode(p));
       ul.appendChild(li);
     });
+
+    var sw = document.getElementById('planSwitch');
+    if (sw) sw.value = currentPlan.key;
+  }
+
+  function openWizard(planKey) {
+    currentPlan = PLANS[planKey] || PLANS.economy;
+    lastFocus = document.activeElement;
+
+    renderPlan();
 
     // reset all demo state — memory only, nothing persisted
     attempts = 0;
@@ -184,6 +194,13 @@
     if (lastFocus && typeof lastFocus.focus === 'function') lastFocus.focus();
     showToast('Your information has been cleared — nothing was saved or sent.');
   }
+
+  /* ---------- plan switcher inside the wizard ---------- */
+  var planSwitch = document.getElementById('planSwitch');
+  planSwitch.addEventListener('change', function () {
+    currentPlan = PLANS[planSwitch.value] || PLANS.economy;
+    renderPlan();
+  });
 
   document.querySelectorAll('[data-plan]').forEach(function (btn) {
     btn.addEventListener('click', function () {
