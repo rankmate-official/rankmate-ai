@@ -189,7 +189,7 @@
     showStep(1);
 
     if (lastFocus && typeof lastFocus.focus === 'function') lastFocus.focus();
-    showToast('Your information has been cleared — nothing was saved or sent.');
+    showToast('Your information has been cleared.');
   }
 
   /* ---------- plan switcher inside the wizard ---------- */
