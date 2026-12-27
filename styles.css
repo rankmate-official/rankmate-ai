@@ -204,7 +204,14 @@ section[id]{scroll-margin-top:86px}
 .chips{display:flex;gap:8px;flex-wrap:wrap}
 
 /* ---------- pricing ---------- */
-.pricing-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;align-items:stretch}
+.plan-tabs{display:flex;gap:6px;background:var(--card);border:1px solid var(--card-b);border-radius:999px;padding:6px;width:max-content;max-width:100%;margin:0 auto 28px}
+.ptab{border:0;background:transparent;color:var(--mut);font:inherit;font-weight:600;font-size:.92rem;padding:9px 26px;border-radius:999px;cursor:pointer;transition:background .25s,color .25s}
+.ptab:hover{color:var(--tx)}
+.ptab.active{background:var(--grad);color:#fff;box-shadow:0 6px 16px rgba(94,102,255,.35)}
+.pricing-grid{display:grid;grid-template-columns:1fr;gap:18px;align-items:stretch;max-width:440px;margin:0 auto}
+.plan{background:var(--card);border:1px solid var(--card-b);border-radius:18px;padding:26px 22px;display:none;flex-direction:column;position:relative;transition:transform .25s,border-color .25s}
+.plan.on{display:flex;animation:planIn .35s ease}
+@keyframes planIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
 .plan{background:var(--card);border:1px solid var(--card-b);border-radius:18px;padding:26px 22px;display:flex;flex-direction:column;position:relative;transition:transform .25s,border-color .25s}
 .plan:hover{transform:translateY(-5px);border-color:rgba(79,124,255,.45)}
 .plan.featured{background:linear-gradient(180deg,rgba(139,92,246,.14),rgba(79,124,255,.07));border-color:rgba(139,92,246,.55)}

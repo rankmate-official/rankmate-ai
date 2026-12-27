@@ -49,24 +49,12 @@
 
   /* ---------- plan data (fictional) ---------- */
   var PLANS = {
-    free: {
-      name: 'Free',
-      price: '$0 / month',
-      due: '$0.00 due today',
-      free: true,
-      perks: [
-        'Limited site analysis (1 project)',
-        'Basic keyword checker',
-        'Initial SEO report',
-        'Community support'
-      ]
-    },
     pro: {
       name: 'Pro',
       price: '$49 / month',
       due: '$49.00 due today',
       perks: [
-        'Everything in the Free plan',
+        'Complete site analysis',
         'Advanced site analytics',
         'Competitor checking',
         'Keyword suggestions',
@@ -148,13 +136,12 @@
 
   /* ---------- open / close wizard ---------- */
   function openWizard(planKey) {
-    currentPlan = PLANS[planKey] || PLANS.free;
+    currentPlan = PLANS[planKey] || PLANS.pro;
     lastFocus = document.activeElement;
 
     document.getElementById('planName').textContent = currentPlan.name;
     document.getElementById('planPriceLine').textContent = currentPlan.price;
     document.getElementById('dueLine').textContent = currentPlan.due;
-    document.getElementById('freeWarn').hidden = !currentPlan.free;
 
     var ul = document.getElementById('planPerks');
     ul.innerHTML = '';
@@ -213,6 +200,32 @@
   });
   document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape' && overlay.classList.contains('open')) closeWizard();
+  });
+
+  /* ---------- pricing plan switcher ---------- */
+  var ptabs = document.querySelectorAll('.ptab');
+  var pcards = document.querySelectorAll('[data-plan-card]');
+
+  function showPlanCard(key) {
+    ptabs.forEach(function (t) {
+      var on = t.getAttribute('data-plantab') === key;
+      t.classList.toggle('active', on);
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
+    pcards.forEach(function (card) {
+      card.classList.remove('on');
+      if (card.getAttribute('data-plan-card') === key) {
+        // re-trigger the entrance animation
+        void card.offsetWidth;
+        card.classList.add('on');
+      }
+    });
+  }
+
+  ptabs.forEach(function (t) {
+    t.addEventListener('click', function () {
+      showPlanCard(t.getAttribute('data-plantab'));
+    });
   });
 
   /* ---------- wizard navigation ---------- */

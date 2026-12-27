@@ -46,7 +46,7 @@
       <a href="#pricing">Pricing</a>
       <a href="#faq">FAQ</a>
       <a href="#contact">Contact</a>
-      <button class="btn btn-primary btn-sm nav-cta" data-plan="free">Start Free</button>
+      <button class="btn btn-primary btn-sm nav-cta" data-plan="pro">Get Started</button>
     </nav>
     <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
   </div>
@@ -65,10 +65,10 @@
       <p class="hero-sub">RankMate AI scans your website, reads the search results like a market analyst, and hands you a prioritized action plan — keywords, content and technical fixes in minutes, not weeks.</p>
       <div class="promo"><svg class="ic"><use href="#i-bell"></use></svg><span>Limited-time offer: <b>80% off</b> every paid plan — from just <b>$1/month</b><sup>*</sup></span></div>
       <div class="hero-cta">
-        <button class="btn btn-primary btn-lg" data-plan="free">Start Free</button>
+        <button class="btn btn-primary btn-lg" data-plan="pro">Get Started</button>
         <a class="btn btn-ghost btn-lg" href="#pricing">View plans</a>
       </div>
-      <p class="fine">No credit card for the Free plan · Set up in 2 minutes · Cancel anytime<br><sup>*</sup>The Business plan carries a $200 activation fee — always read the fine print.</p>
+      <p class="fine">Set up in 2 minutes · Cancel anytime<br><sup>*</sup>The Business plan carries a $200 activation fee — always read the fine print.</p>
     </div>
     <div class="hero-visual reveal">
       <div class="dash" aria-hidden="true">
@@ -143,9 +143,9 @@
     <div class="cta-card reveal">
       <div>
         <h3>See your website the way Google does</h3>
-        <p>Run your first analysis free — no credit card, no setup, two minutes.</p>
+        <p>Run your first analysis — no setup, two minutes.</p>
       </div>
-      <button class="btn btn-primary btn-lg" data-plan="free">Start Free</button>
+      <button class="btn btn-primary btn-lg" data-plan="pro">Get Started</button>
     </div>
   </div>
 </section>
@@ -291,27 +291,20 @@
     <div class="sec-head reveal">
       <span class="kick">Pricing</span>
       <h2>Simple plans that <span class="grad">grow with you</span></h2>
-      <p>Four plans for every stage — from a first site to a full agency. Every button opens the demo sign-up flow.</p>
+      <p>Three plans for every stage — from a growing site to a full agency. Use the tabs to switch between plans. Every button opens the demo sign-up flow.</p>
+    </div>
+    <div class="plan-tabs" role="tablist" aria-label="Choose a plan">
+      <button class="ptab active" role="tab" aria-selected="true" data-plantab="pro">Pro</button>
+      <button class="ptab" role="tab" aria-selected="false" data-plantab="business">Business</button>
+      <button class="ptab" role="tab" aria-selected="false" data-plantab="enterprise">Enterprise</button>
     </div>
     <div class="pricing-grid reveal">
-      <article class="plan">
-        <h3>Free</h3>
-        <p class="plan-tag">For trying things out</p>
-        <div class="price"><span class="amount">$0</span><span class="per">/month</span></div>
-        <ul>
-          <li><svg class="ic"><use href="#i-check"></use></svg>Limited site analysis (1 project)</li>
-          <li><svg class="ic"><use href="#i-check"></use></svg>Basic keyword checker</li>
-          <li><svg class="ic"><use href="#i-check"></use></svg>Initial SEO report</li>
-          <li><svg class="ic"><use href="#i-check"></use></svg>Community support</li>
-        </ul>
-        <button class="btn btn-ghost plan-btn" data-plan="free">Select Plan</button>
-      </article>
-      <article class="plan">
+      <article class="plan on" data-plan-card="pro">
         <h3>Pro</h3>
         <p class="plan-tag">For growing sites</p>
         <div class="price"><span class="amount">$49</span><span class="per">/month</span></div>
         <ul>
-          <li><svg class="ic"><use href="#i-check"></use></svg>Everything in the Free plan</li>
+          <li><svg class="ic"><use href="#i-check"></use></svg>Complete site analysis</li>
           <li><svg class="ic"><use href="#i-check"></use></svg>Advanced site analytics</li>
           <li><svg class="ic"><use href="#i-check"></use></svg>Competitor checking</li>
           <li><svg class="ic"><use href="#i-check"></use></svg>Keyword suggestions</li>
@@ -319,7 +312,7 @@
         </ul>
         <button class="btn btn-primary plan-btn" data-plan="pro">Select Plan</button>
       </article>
-      <article class="plan featured">
+      <article class="plan featured on" data-plan-card="business">
         <span class="badge">Most Popular</span>
         <h3>Business</h3>
         <p class="plan-tag">For serious growth</p>
@@ -335,7 +328,7 @@
         </ul>
         <button class="btn btn-primary plan-btn" data-plan="business">Select Plan</button>
       </article>
-      <article class="plan">
+      <article class="plan on" data-plan-card="enterprise">
         <h3>Enterprise</h3>
         <p class="plan-tag">For teams and agencies</p>
         <div class="price"><span class="amount">Custom</span><span class="per">pricing</span></div>
@@ -366,8 +359,8 @@
         <p>No. This website is an educational demo that imitates the design and behavior patterns of suspicious internet forms. Nothing you enter is saved or sent anywhere. See the full disclaimer in the footer.</p>
       </details>
       <details>
-        <summary>Do I need a credit card for the Free plan?</summary>
-        <p>A real free plan would not ask for one. Notice that in this demo even the "free" plan eventually asks for card details in step 3 — that is a classic red flag we deliberately reproduced so you learn to recognize it.</p>
+        <summary>Why does every plan button lead to a payment step?</summary>
+        <p>A trustworthy product explains exactly what you are paying for before asking for card details. In this demo, the payment step appears within seconds of clicking any plan — that urgency is a classic red flag we deliberately reproduced so you learn to recognize it.</p>
       </details>
       <details>
         <summary>How does the AI analyze my website?</summary>
@@ -474,7 +467,7 @@
     </div>
 
     <section class="wstep" data-step="1">
-      <h3>You picked the <span class="grad" id="planName">Free</span> plan</h3>
+      <h3>You picked the <span class="grad" id="planName">Pro</span> plan</h3>
       <p class="sub">Review the plan summary below, then continue to see how this sign-up flow unfolds.</p>
       <span class="price-line" id="planPriceLine">$0 / month</span>
       <ul class="perks" id="planPerks"></ul>
