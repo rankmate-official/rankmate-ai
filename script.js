@@ -97,7 +97,6 @@
   var steps = overlay.querySelectorAll('.wstep');
   var dots = overlay.querySelectorAll('.steps3 .s');
   var payErr = document.getElementById('payErr');
-  var eduHint = document.getElementById('eduHint');
   var toastEl = document.getElementById('toast');
 
   var currentPlan = null;
@@ -171,7 +170,6 @@
     attempts = 0;
     clearFields();
     payErr.hidden = true;
-    eduHint.hidden = true;
 
     overlay.classList.add('open');
     overlay.setAttribute('aria-hidden', 'false');
@@ -188,7 +186,6 @@
     clearFields();
     attempts = 0;
     payErr.hidden = true;
-    eduHint.hidden = true;
     showStep(1);
 
     if (lastFocus && typeof lastFocus.focus === 'function') lastFocus.focus();
@@ -269,7 +266,6 @@
   document.getElementById('payBtn').addEventListener('click', function () {
     attempts++;
     payErr.hidden = false;
-    if (attempts >= 3) eduHint.hidden = false;
     modal.classList.remove('shake');
     void modal.offsetWidth; // restart animation
     modal.classList.add('shake');
