@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RankMate AI — AI-Powered SEO Platform (Educational Demo)</title>
+<meta name="description" content="RankMate AI is a fictional AI SEO platform. This website is an educational demo that imitates the design and behavior patterns of suspicious internet forms. Nothing is real, nothing is stored.">
+<meta name="theme-color" content="#070b16">
+<meta property="og:title" content="RankMate AI — AI-Powered SEO Platform (Educational Demo)">
+<meta property="og:description" content="A fictional AI SEO platform built to teach people how suspicious online forms look and behave.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%234f7cff'/%3E%3Cstop offset='1' stop-color='%238b5cf6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='url(%23g)'/%3E%3Cpath d='M36 12 20 38h11l-3 14 16-26H33l3-14z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-zap" viewBox="0 0 24 24"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m21 21-4.5-4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="1.4" fill="currentColor"/></symbol>
+  <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24"><path d="M12 20h9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M18 17V9M13 17V5M8 17v-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="m22 7-10 6L2 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="10" r="3" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7v5l3 3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 9v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="17" r="1.2" fill="currentColor"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+</svg>
+
+<div class="announce">Launch offer: <b>80% off</b> all paid plans — from $1/month* · <a href="#pricing">See pricing</a></div>
+
+<header class="site-head">
+  <div class="container head-in">
+    <a class="brand" href="#home">
+      <span class="logo"><svg class="ic"><use href="#i-zap"></use></svg></span>
+      <span class="brand-name">RankMate <b>AI</b></span>
+    </a>
+    <nav class="nav" id="siteNav" aria-label="Main navigation">
+      <a href="#features">Features</a>
+      <a href="#how">How it works</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+      <button class="btn btn-primary btn-sm nav-cta" data-plan="free">Start Free</button>
+    </nav>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="home">
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+  <div class="container hero-grid">
+    <div class="hero-copy reveal">
+      <span class="pill"><svg class="ic"><use href="#i-zap"></use></svg> AI-powered SEO platform</span>
+      <h1>Put your website on <span class="grad">page one</span> — with the power of AI</h1>
+      <p class="hero-sub">RankMate AI scans your website, reads the search results like a market analyst, and hands you a prioritized action plan — keywords, content and technical fixes in minutes, not weeks.</p>
+      <div class="promo"><svg class="ic"><use href="#i-bell"></use></svg><span>Limited-time offer: <b>80% off</b> every paid plan — from just <b>$1/month</b><sup>*</sup></span></div>
+      <div class="hero-cta">
+        <button class="btn btn-primary btn-lg" data-plan="free">Start Free</button>
+        <a class="btn btn-ghost btn-lg" href="#pricing">View plans</a>
+      </div>
+      <p class="fine">No credit card for the Free plan · Set up in 2 minutes · Cancel anytime<br><sup>*</sup>The Business plan carries a $200 activation fee — always read the fine print.</p>
+    </div>
+    <div class="hero-visual reveal">
+      <div class="dash" aria-hidden="true">
+        <div class="dash-top"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dash-url">app.rankmate.example/dashboard</span></div>
+        <div class="dash-body">
+          <div class="dash-row">
+            <div class="mini-card"><span class="num grad-t">87</span><span class="lbl">SEO score</span></div>
+            <div class="mini-card"><span class="num up">+63%</span><span class="lbl">Organic clicks, 6 months</span></div>
+          </div>
+          <svg class="spark" viewBox="0 0 300 70" preserveAspectRatio="none">
+            <defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4f7cff"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient></defs>
+            <path d="M0 58 25 52 50 55 75 44 100 47 125 36 150 39 175 28 200 32 225 20 250 24 275 12 300 8" fill="none" stroke="url(#lg)" stroke-width="3" stroke-linecap="round"/>
+            <path d="M0 58 25 52 50 55 75 44 100 47 125 36 150 39 175 28 200 32 225 20 250 24 275 12 300 8 L300 70 0 70 Z" fill="url(#lg)" opacity=".12"/>
+          </svg>
+          <div>
+            <div class="kw-mini"><span>best crm for small business</span><span class="chip">+4</span></div>
+            <div class="kw-mini"><span>email automation tools</span><span class="chip">+2</span></div>
+            <div class="kw-mini"><span>seo checklist 2026</span><span class="chip warn">-1</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FEATURES ============ -->
+<section class="sec" id="features">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="kick">Features</span>
+      <h2>Everything you need to <span class="grad">outrank</span> the competition</h2>
+      <p>Six tools working together, powered by one AI engine.</p>
+    </div>
+    <div class="grid-3 reveal">
+      <article class="card">
+        <div class="f-icon"><svg class="ic"><use href="#i-search"></use></svg></div>
+        <h3>AI Keyword Research</h3>
+        <p>Discover thousands of opportunities with search volume, difficulty and buyer intent scored for every single keyword.</p>
+      </article>
+      <article class="card">
+        <div class="f-icon"><svg class="ic"><use href="#i-target"></use></svg></div>
+        <h3>Competitor Radar</h3>
+        <p>See which keywords your rivals rank for, where they slip, and which gaps you can take over this week.</p>
+      </article>
+      <article class="card">
+        <div class="f-icon"><svg class="ic"><use href="#i-wrench"></use></svg></div>
+        <h3>Technical Health Audit</h3>
+        <p>Crawl-level checks for speed, mobile experience, broken links, meta tags and 60+ other ranking signals.</p>
+      </article>
+      <article class="card">
+        <div class="f-icon"><svg class="ic"><use href="#i-pen"></use></svg></div>
+        <h3>AI Content Writer</h3>
+        <p>Turn a target keyword into a brief, an outline, or a full draft — optimized and written in your brand voice.</p>
+      </article>
+      <article class="card">
+        <div class="f-icon"><svg class="ic"><use href="#i-chart"></use></svg></div>
+        <h3>Rank Tracking</h3>
+        <p>Daily position updates for every keyword, with instant alerts when anything moves up or down.</p>
+      </article>
+      <article class="card">
+        <div class="f-icon"><svg class="ic"><use href="#i-bell"></use></svg></div>
+        <h3>Smart Alerts</h3>
+        <p>Get notified the moment your rankings, traffic or Core Web Vitals change — before your visitors notice.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA BAND ============ -->
+<section class="cta-band" aria-label="Get started">
+  <div class="container">
+    <div class="cta-card reveal">
+      <div>
+        <h3>See your website the way Google does</h3>
+        <p>Run your first analysis free — no credit card, no setup, two minutes.</p>
+      </div>
+      <button class="btn btn-primary btn-lg" data-plan="free">Start Free</button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ AI ENGINE ============ -->
+<section class="sec" id="ai">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="kick">AI Engine</span>
+      <h2>An AI engine built for search</h2>
+      <p>Under the hood, RankMate AI combines a semantic crawler with models trained to understand how pages earn rankings — then explains everything in plain language.</p>
+    </div>
+    <div class="ai-grid">
+      <div class="reveal">
+        <div class="ai-list">
+          <div class="ai-item"><svg class="ic"><use href="#i-check"></use></svg><div><b>Semantic understanding.</b> <p>It reads your pages the way a human reviewer would — not just as keyword counts.</p></div></div>
+          <div class="ai-item"><svg class="ic"><use href="#i-check"></use></svg><div><b>Predictive ranking models.</b> <p>Estimates how hard each keyword is before you invest a single hour in it.</p></div></div>
+          <div class="ai-item"><svg class="ic"><use href="#i-check"></use></svg><div><b>Anomaly detection.</b> <p>Flags sudden ranking or traffic drops and suggests the most likely cause.</p></div></div>
+          <div class="ai-item"><svg class="ic"><use href="#i-check"></use></svg><div><b>Multilingual generation.</b> <p>Produces optimized content in 20+ languages, tuned per market.</p></div></div>
+        </div>
+      </div>
+      <div class="mock chat reveal" aria-hidden="true">
+        <div class="bubble user">Why did my traffic drop last week?</div>
+        <div class="bubble bot"><b>Three likely causes:</b> (1) a Google core update rolled out on the 14th; (2) two of your top pages lost their strongest backlinks; (3) /pricing/ now loads in 6.1s on mobile. Here is a fix for each — ranked by impact.</div>
+        <div class="bubble user">Fix the pricing page first.</div>
+        <div class="bubble bot"><b>Done — added to your plan.</b> Compress the hero image (saves ~2.8s), defer the chat widget, and preload the font. Estimated result: LCP under 2.5s within a week.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STATS ============ -->
+<section class="stats reveal" aria-label="Platform statistics">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat"><b>12,400+</b><span>Websites analyzed</span></div>
+      <div class="stat"><b>1.8M</b><span>Keywords tracked daily</span></div>
+      <div class="stat"><b>63%</b><span>Average traffic growth in 6 months</span></div>
+      <div class="stat"><b>4.9/5</b><span>Average beta-user rating</span></div>
+    </div>
+    <p class="fine">All figures are illustrative demo data — not real measurements.</p>
+  </div>
+</section>
+
+<!-- ============ HOW IT WORKS ============ -->
+<section class="sec" id="how">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="kick">How it works</span>
+      <h2>From domain to action plan in four steps</h2>
+    </div>
+    <div class="steps reveal">
+      <div class="step"><span class="step-num">1</span><h3>Add your domain</h3><p>Type your website address. No plugins, no code, no server access needed.</p></div>
+      <div class="step"><span class="step-num">2</span><h3>AI scans everything</h3><p>The crawler and AI engine audit your pages, keywords and competitors within minutes.</p></div>
+      <div class="step"><span class="step-num">3</span><h3>Get your action plan</h3><p>A prioritized list of fixes, keywords and content ideas, explained in plain language.</p></div>
+      <div class="step"><span class="step-num">4</span><h3>Watch rankings climb</h3><p>Track progress daily and receive fresh recommendations every week.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ KEYWORDS ============ -->
+<section class="sec cap" id="keywords">
+  <div class="container cap-grid">
+    <div class="txt reveal">
+      <span class="kick">Keyword Analysis</span>
+      <h2>Find the keywords your rivals missed</h2>
+      <p>Type a seed topic and RankMate AI returns thousands of related searches with realistic volume, difficulty and intent scores. Clusters group keywords by topic so you can plan whole pages, not single words. Every keyword is scored against your actual site strength — so you chase battles you can win.</p>
+    </div>
+    <div class="mock reveal" aria-hidden="true">
+      <div class="mock-head">Keyword ideas <span class="chip info">seed: crm software</span></div>
+      <div class="mock-scroll"><div class="ktable">
+        <div class="krow khead"><span>Keyword</span><span>Volume</span><span>Diff.</span><span>Intent</span></div>
+        <div class="krow"><span>best crm for small business</span><span>12,400</span><span><i class="lvl mid">43</i></span><span>Commercial</span></div>
+        <div class="krow"><span>crm with email automation</span><span>8,900</span><span><i class="lvl mid">37</i></span><span>Commercial</span></div>
+        <div class="krow"><span>what is a crm system</span><span>22,100</span><span><i class="lvl hard">51</i></span><span>Informational</span></div>
+        <div class="krow"><span>free crm for startups</span><span>5,400</span><span><i class="lvl easy">29</i></span><span>Informational</span></div>
+        <div class="krow"><span>crm vs spreadsheet</span><span>1,900</span><span><i class="lvl easy">18</i></span><span>Informational</span></div>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ COMPETITORS ============ -->
+<section class="sec cap cap-alt" id="competitors">
+  <div class="container cap-grid flip">
+    <div class="txt reveal">
+      <span class="kick">Competitor Analysis</span>
+      <h2>Know your rivals better than they know themselves</h2>
+      <p>Add any competitor's domain and see their top keywords, best pages and traffic trends side by side with yours. RankMate AI highlights the exact keywords where they rank just below you — the easiest wins — and alerts you the moment a rival starts climbing for one of your money terms.</p>
+    </div>
+    <div class="mock reveal" aria-hidden="true">
+      <div class="mock-head">Organic traffic share <span class="chip">live view</span></div>
+      <div class="brow"><span class="bname">rivalone.com</span><div class="bar"><i style="width:34%"></i></div><span class="bval">34%</span></div>
+      <div class="brow"><span class="bname">anotherseo.io</span><div class="bar"><i style="width:22%"></i></div><span class="bval">22%</span></div>
+      <div class="brow you"><span class="bname">yourwebsite.com</span><div class="bar"><i style="width:18%"></i></div><span class="bval">18%</span></div>
+      <div class="brow"><span class="bname">shopfast.net</span><div class="bar"><i style="width:11%"></i></div><span class="bval">11%</span></div>
+      <p class="mini">Your site gained 4 positions on tracked keywords this week.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TECHNICAL AUDIT ============ -->
+<section class="sec cap" id="audit">
+  <div class="container cap-grid">
+    <div class="txt reveal">
+      <span class="kick">Technical Health</span>
+      <h2>A health check for every page</h2>
+      <p>The crawler checks speed, mobile experience, indexing, meta tags, internal links, structured data and 60+ more signals, then sorts everything by impact: what to fix first, why it matters, and exactly how to fix it. Re-runs can be scheduled weekly so regressions never sneak up on you.</p>
+    </div>
+    <div class="mock reveal" aria-hidden="true">
+      <div class="mock-head">Audit summary — yourwebsite.com <span class="score-pill">87/100</span></div>
+      <ul class="alist">
+        <li><span>Page speed (mobile)</span><span class="sev high">Fix first</span></li>
+        <li><span>Missing meta descriptions — 14 pages</span><span class="sev med">Medium</span></li>
+        <li><span>Broken internal links — 3 found</span><span class="sev med">Medium</span></li>
+        <li><span>HTTPS &amp; security</span><span class="sev ok">Passed</span></li>
+        <li><span>Core Web Vitals (LCP 2.1s)</span><span class="sev ok">Good</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTENT GENERATION ============ -->
+<section class="sec cap cap-alt" id="content">
+  <div class="container cap-grid flip">
+    <div class="txt reveal">
+      <span class="kick">SEO Content</span>
+      <h2>Content that Google and readers both love</h2>
+      <p>Give the AI a keyword and it returns a full brief: target word count, questions to answer, entities to include, and a ready-to-edit draft with headings, internal link suggestions and an optimized meta description. Every draft ships with an SEO score you can improve before publishing.</p>
+    </div>
+    <div class="mock reveal" aria-hidden="true">
+      <div class="mock-head">AI draft — ready to edit <span class="chip">generated in 9s</span></div>
+      <h4 class="draft-title">10 Proven Ways to Reduce Bounce Rate (2026 Guide)</h4>
+      <p class="draft-meta"><b>Meta description:</b> Learn 10 practical ways to reduce bounce rate — from faster hero sections to intent-matched content — with a tested example for each.</p>
+      <div class="chips"><span class="chip info">1,450 words</span><span class="chip">Grade 8 readability</span><span class="chip grad-chip">SEO score 92</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PRICING ============ -->
+<section class="sec" id="pricing">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="kick">Pricing</span>
+      <h2>Simple plans that <span class="grad">grow with you</span></h2>
+      <p>Four plans for every stage — from a first site to a full agency. Every button opens the demo sign-up flow.</p>
+    </div>
+    <div class="pricing-grid reveal">
+      <article class="plan">
+        <h3>Free</h3>
+        <p class="plan-tag">For trying things out</p>
+        <div class="price"><span class="amount">$0</span><span class="per">/month</span></div>
+        <ul>
+          <li><svg class="ic"><use href="#i-check"></use></svg>Limited site analysis (1 project)</li>
+          <li><svg class="ic"><use href="#i-check"></use></svg>Basic keyword checker</li>
+          <li><svg class="ic"><use href="#i-check"></use></svg>Initial SEO report</li>
+          <li><svg class="ic"><use href="#i-check"></use></svg>Community support</li>
+        </ul>
+        <button class="btn btn-ghost plan-btn" data-plan="free">Select Plan</button>
+      </article>
+      <article class="plan">
+        <h3>Pro</h3>
+        <p class="plan-tag">For growing sites</p>
+        <div class="price"><span class="amount">$49</span><span class="per">/month</span></div>
+        <ul>
+          <li><svg class="ic"><use href="#i-check"></use></svg>Everything in the Free plan</li>
+          <li><svg class="ic"><use href="#i-check"></use></svg>Advanced site analytics</li>
+          <li><svg class="ic"><use href="#i-check"></use></svg>Competitor checking</li>
+          <li><svg class="ic"><use href="#i-check"></use></svg>Keyword suggestions</li>
+          <li><svg class="ic"><use href="#i-check"></use></svg>Monthly reports</li>
+        </ul>
+        <button class="btn btn-primary plan-btn" data-plan="pro">Select Plan</button>
+      </article>
+      <article class="plan featured">
+        <span class="badge">Most Popular</span>
+        <h3>Business</h3>
+        <p class="plan-tag">For serious growth</p>
+        <div class="price"><span class="amount">$200</span><span class="per">activation</span></div>
+        <p class="price-sub">then just <b>$1/month</b> — unusual, right? Read the note below.</p>
+        <ul>
+          <li><svg class="ic"><use href="#i-check"></use></svg>Everything in the Pro plan</li>
+          <li><svg class="ic"><use href="#i-check"></use></svg>Unlimited keyword research</li>
+          <li><svg class="ic"><use href="#i-check"></use></svg>Weekly automated audits</li>
+          <li><svg class="ic"><use href="#i-check"></use></svg>AI content writer — 50 articles / month</li>
+          <li><svg class="ic"><use href="#i-check"></use></svg>Rank tracking for 500 keywords</li>
+          <li><svg class="ic"><use href="#i-check"></use></svg>Priority support</li>
+        </ul>
+        <button class="btn btn-primary plan-btn" data-plan="business">Select Plan</button>
+      </article>
+      <article class="plan">
+        <h3>Enterprise</h3>
+        <p class="plan-tag">For teams and agencies</p>
+        <div class="price"><span class="amount">Custom</span><span class="per">pricing</span></div>
+        <ul>
+          <li><svg class="ic"><use href="#i-check"></use></svg>Unlimited site analysis</li>
+          <li><svg class="ic"><use href="#i-check"></use></svg>All advanced features</li>
+          <li><svg class="ic"><use href="#i-check"></use></svg>Dedicated success manager</li>
+          <li><svg class="ic"><use href="#i-check"></use></svg>Custom branded reports</li>
+          <li><svg class="ic"><use href="#i-check"></use></svg>SLA and special support</li>
+        </ul>
+        <button class="btn btn-ghost plan-btn" data-plan="enterprise">Select Plan</button>
+      </article>
+    </div>
+    <p class="pricing-fine">All prices are in USD and entirely fictional — no real payments are processed anywhere on this site. The Business plan's unusual structure (a $200 activation fee plus $1 per month) is intentional: it mirrors the "huge first charge, tiny recurring fee" pattern used by suspicious websites, so you can learn to spot it.</p>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="sec" id="faq">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="kick">FAQ</span>
+      <h2>Frequently asked questions</h2>
+    </div>
+    <div class="faq-wrap reveal">
+      <details>
+        <summary>Is RankMate AI a real service?</summary>
+        <p>No. This website is an educational demo that imitates the design and behavior patterns of suspicious internet forms. Nothing you enter is saved or sent anywhere. See the full disclaimer in the footer.</p>
+      </details>
+      <details>
+        <summary>Do I need a credit card for the Free plan?</summary>
+        <p>A real free plan would not ask for one. Notice that in this demo even the "free" plan eventually asks for card details in step 3 — that is a classic red flag we deliberately reproduced so you learn to recognize it.</p>
+      </details>
+      <details>
+        <summary>How does the AI analyze my website?</summary>
+        <p>You enter a domain, the crawler reviews your pages, and the AI model scores technical health, keywords and content — then builds a prioritized action plan in plain language.</p>
+      </details>
+      <details>
+        <summary>How long does the first report take?</summary>
+        <p>In the fiction of this demo, most reports are ready within a few minutes. In reality, nothing is analyzed at all — this is a static educational page.</p>
+      </details>
+      <details>
+        <summary>Can I cancel my subscription anytime?</summary>
+        <p>In a real product, yes — month-to-month plans should always let you cancel. In this demo there is no real subscription at all, so there is nothing to cancel.</p>
+      </details>
+      <details>
+        <summary>Why does the payment step always say my information is incorrect?</summary>
+        <p>Because that is the lesson. The demo repeats one vague error no matter what you type — the same trick real suspicious forms use: they never tell you which field is wrong, hoping you will keep retrying. After three attempts, the wizard explains this to you directly.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="sec" id="about">
+  <div class="container about-grid">
+    <div class="reveal">
+      <span class="kick">About Us</span>
+      <h2>Built by SEO nerds, for everyone else</h2>
+      <p style="margin-top:14px">RankMate AI started in 2024 as a weekend project by three SEO engineers and one machine-learning researcher who were tired of tools that bury insights under jargon. The idea was simple: an analyst that never sleeps, always explains itself, and never hides a fee in the fine print.</p>
+      <p style="margin-top:12px">Today the team ships weekly updates, publishes its model changelog openly, and answers every support ticket in under four hours. That is the story we would tell if we existed.</p>
+      <p class="fine">Note: the team, the story and every detail on this page are invented for this educational demo.</p>
+    </div>
+    <div class="values reveal">
+      <div class="value"><svg class="ic"><use href="#i-shield"></use></svg><div><b>Transparency first</b><p>Every price, fee and limitation is written out — nothing buried.</p></div></div>
+      <div class="value"><svg class="ic"><use href="#i-pen"></use></svg><div><b>Plain language over jargon</b><p>Recommendations a beginner can act on, an expert can respect.</p></div></div>
+      <div class="value"><svg class="ic"><use href="#i-zap"></use></svg><div><b>Explanations, not magic</b><p>The AI always shows why it suggests something, not just what.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="sec" id="contact">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="kick">Contact</span>
+      <h2>Talk to a (fictional) human</h2>
+    </div>
+    <div class="contact-grid reveal">
+      <div class="card"><h3><svg class="ic"><use href="#i-mail"></use></svg>Email</h3><p><b>hello@rankmate.example</b><br>A reserved demo address — replies are not sent.</p></div>
+      <div class="card"><h3><svg class="ic"><use href="#i-phone"></use></svg>Phone</h3><p><b>+1 (555) 014-2266</b><br>555-01xx numbers are reserved for fiction.</p></div>
+      <div class="card"><h3><svg class="ic"><use href="#i-pin"></use></svg>Office</h3><p><b>42 Innovation Way, Suite 900</b><br>Springfield, United States — does not exist.</p></div>
+      <div class="card"><h3><svg class="ic"><use href="#i-clock"></use></svg>Hours</h3><p><b>Mon–Fri, 9:00–18:00</b><br>Pacific Time (fictional, of course).</p></div>
+    </div>
+    <p class="contact-note">None of these channels are monitored — this section only demonstrates a typical contact layout.</p>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="#home">
+          <span class="logo"><svg class="ic"><use href="#i-zap"></use></svg></span>
+          <span class="brand-name">RankMate <b>AI</b></span>
+        </a>
+        <p>AI-powered SEO, explained in plain language. A fictional product built for education.</p>
+      </div>
+      <div class="foot-col">
+        <h4>Product</h4>
+        <a href="#features">Features</a>
+        <a href="#how">How it works</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+      </div>
+      <div class="foot-col">
+        <h4>Company</h4>
+        <a href="#ai">AI Engine</a>
+        <a href="#keywords">Keyword Analysis</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+    <div class="disclaimer">
+      <b>Educational disclaimer —</b> This project is merely an educational sample for recognizing the design and behavior patterns of suspicious internet forms, and it has no connection whatsoever to any real service. No real company names, logos or visual identities have been copied, and nothing you enter on this website is ever saved or sent anywhere.
+    </div>
+    <div class="copyright">
+      <span>© 2026 RankMate AI — a fictional project for education. All rights reserved.</span>
+      <span>If a real website's forms behave like the ones here, treat it as a red flag.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ SIGN-UP WIZARD (3-step demo) ============ -->
+<div class="overlay" id="overlay" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="wizTitle" id="modal">
+    <div id="wizTitle" class="sr-only">Sign-up wizard demo</div>
+    <button class="x" id="wizClose" aria-label="Close and clear your information"><svg class="ic"><use href="#i-x"></use></svg></button>
+    <div class="steps3" aria-hidden="true">
+      <span class="s active">1 · Plan</span>
+      <span class="s">2 · Details</span>
+      <span class="s">3 · Payment</span>
+    </div>
+
+    <section class="wstep" data-step="1">
+      <h3>You picked the <span class="grad" id="planName">Free</span> plan</h3>
+      <p class="sub">Review the plan summary below, then continue to see how this sign-up flow unfolds.</p>
+      <span class="price-line" id="planPriceLine">$0 / month</span>
+      <ul class="perks" id="planPerks"></ul>
+      <button class="btn btn-primary btn-block" id="toStep2">Continue</button>
+      <button class="btn btn-ghost btn-block" data-close>Cancel</button>
+    </section>
+
+    <section class="wstep" data-step="2" hidden>
+      <h3>Where should we send your report?</h3>
+      <p class="sub">Two fields — that is all this step asks for.</p>
+      <label>Email address
+        <input type="email" id="fEmail" placeholder="you@example.com" autocomplete="off">
+      </label>
+      <label>Website domain
+        <input type="text" id="fDomain" placeholder="yourwebsite.com" autocomplete="off">
+      </label>
+      <p class="mini">This demo collects nothing — the values live only in this browser tab's memory.</p>
+      <button class="btn btn-primary btn-block" id="toStep3">Continue</button>
+      <button class="btn btn-ghost btn-block" id="back1">Back</button>
+    </section>
+
+    <section class="wstep" data-step="3" hidden>
+      <h3>Payment details</h3>
+      <div class="notice"><svg class="ic"><use href="#i-shield"></use></svg><span>This step is a simulation. Use only fictional test numbers — for example <b>4242 4242 4242 4242</b>, expiry <b>12/34</b>, CVC <b>123</b>. Never enter real card details.</span></div>
+      <label>Name on card
+        <input type="text" id="fName" placeholder="Alex Morgan" autocomplete="off">
+      </label>
+      <label>Card number
+        <input type="text" id="fCard" inputmode="numeric" placeholder="4242 4242 4242 4242" autocomplete="off">
+      </label>
+      <div class="row2">
+        <label>Expiry (MM/YY)
+          <input type="text" id="fExp" inputmode="numeric" placeholder="12/34" maxlength="5" autocomplete="off">
+        </label>
+        <label>CVC
+          <input type="text" id="fCvc" inputmode="numeric" placeholder="123" maxlength="4" autocomplete="off">
+        </label>
+      </div>
+      <p class="mini" id="dueLine">$0.00 due today</p>
+      <p class="warnbox" id="freeWarn" hidden>Heads-up: even the "free" plan is asking for card details here — a classic red flag on suspicious websites.</p>
+      <div class="err" id="payErr" hidden><svg class="ic"><use href="#i-alert"></use></svg><span>The information you entered is incorrect.</span></div>
+      <div class="hintbox" id="eduHint" hidden><b>Educational note:</b> that error appears on purpose no matter what you type. Suspicious forms often do exactly this — a vague message that never names the wrong field, so you keep retrying (and getting frustrated). Close the window and your data is cleared.</div>
+      <button class="btn btn-primary btn-block" id="payBtn">Confirm &amp; Subscribe</button>
+      <button class="btn btn-ghost btn-block" id="back2">Back</button>
+    </section>
+
+    <p class="wiz-foot">This project is merely an educational sample for recognizing the design and behavior patterns of suspicious internet forms, and has no connection to any real service. Nothing you type is saved or sent — it stays in this browser tab only, and is cleared the moment you close this window.</p>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
